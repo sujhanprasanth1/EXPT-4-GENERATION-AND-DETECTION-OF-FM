@@ -50,9 +50,14 @@ analysis.
  If any Error, correct it in code and execute again 
 
 # TABULATION 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/5d90cd29-c6c7-49e5-93cc-6d892c0c8ca7" />
 
 # CALCULATION 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/c9458335-12ee-4104-b41f-193aff4c7024" />
+
 
 # MODEL GRAPH 
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/76f4a14b-d7ae-411a-b3ad-0b09d287e68b" />
 
 # RESULT
+Thus, the FM signal have been simulated successfully.
